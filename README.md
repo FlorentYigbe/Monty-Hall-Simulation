@@ -2,11 +2,11 @@
 
 ## Overview
 
-This exercise solves the famous Monty Hall problem using the Monte Carlo method: a technique that uses repeated random sampling to approximate a numerical result.
+This exercise solves the famous Monty Hall problem using the Monte Carlo method.
 
 ## Concept
 
-There are 3 doors. Behind one is a car, behind the other two are goats. The contestant picks a door, then the host — who knows where the car is — opens one of the remaining doors, always revealing a goat. The contestant can then stay with their original door, or switch to the other unopened one.
+There are 3 doors. Behind one is a car, behind the other two are goats. The contestant picks a door, then the host - who knows where the car is - opens one of the remaining doors, always revealing a goat. The contestant can then stay with their original door, or switch to the other unopened one.
 
 Intuition suggests the odds are 50/50, but that's wrong.
 
